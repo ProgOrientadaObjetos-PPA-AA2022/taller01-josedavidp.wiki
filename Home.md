@@ -1,0 +1,6 @@
+Welcome to the taller01-josedavidp wiki!
+Pilares fundamentales de Programación Orientada a Objetos
+El primer pilar es la **Abstracción**, esta tiene la capacidad de obtener y aislar toda la información. Este proceso permite seleccionar las características relevantes dentro de un conjunto e identificar comportamientos comunes para definir nuevos tipos de identidades, este proceso es muy importante en el proceso de diseño y análisis orientado a objeto.
+El segundo pilar es **Herencia**, la cual es una manera de reutilizar un código, esto debido a que se puede definir relaciones jerárquicas entre clases, cuando una clase hereda sus miembros a otras clases, a la primera se le conoce como clase base o superclase, y a las segundas como subclases o clases derivadas. Cuando un objeto hereda de más de una clase se dice que hay herencia múltiple.
+El tercero es **Polimorfismo**, al que se refiere a la posibilidad de definir clases diferentes de métodos que nombran de misma forma pero se comportarán de una manera distinta
+El último se refiere al **Encapsulamiento**, esta es la forma en la que se puede visualizar la información, ya sea privada, pública, etc
